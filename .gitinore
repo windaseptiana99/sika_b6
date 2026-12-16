@@ -1,0 +1,9 @@
+
+# Credential database lokal
+config/database.php
+
+# File sementara
+test_koneksi.php
+
+# Log
+*.log
