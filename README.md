@@ -80,3 +80,6 @@ Aplikasi menerapkan beberapa mekanisme keamanan:
 Proyek Praktikum Aplikasi Berbasis Platform.
 
 Sistem Informasi Akademik (SIKA).
+## Update Bab 8
+Finalisasi pengembangan sistem SIKA, dokumentasi, pengujian, dan pembaruan tampilan aplikasi.
+Tanggal: 30 Desember 2026.
